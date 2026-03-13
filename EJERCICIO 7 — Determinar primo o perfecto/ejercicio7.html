@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+function esPrimo(n){
+
+for(let i=2;i<n;i++){
+
+if(n % i === 0){
+return false;
+}
+
+}
+
+return true;
+
+}
+
+function esPerfecto(n){
+
+let suma=0;
+
+for(let i=1;i<n;i++){
+
+if(n % i===0){
+suma+=i;
+}
+
+}
+
+return suma===n;
+
+}
+
+let num = prompt("Ingrese un número");
+
+if(esPrimo(num) && esPerfecto(num)){
+alert("El número es primo y perfecto");
+}
+
+else if(esPrimo(num)){
+alert("El número es primo");
+}
+
+else if(esPerfecto(num)){
+alert("El número es perfecto");
+}
+
+else{
+alert("No es primo ni perfecto");
+}
+
+</script>
+
+</body>
+</html>
